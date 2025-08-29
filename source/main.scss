@@ -1,0 +1,57 @@
+@use 'variaveis';
+@use 'reset';
+
+@mixin display() {
+    display: flex;
+}
+
+body {
+    background-color: variaveis.$corPrincipal;
+}
+
+header {
+    background-color: variaveis.$corSecundaria;
+    
+    .container {
+        @include display();
+        justify-content: space-between;
+        align-items: center;
+
+        .menu {
+            @include display();
+            
+            a {
+                color: #fff;
+                margin: 8px;
+            }
+        }
+    }
+}
+
+.container {
+    max-width: 1024px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+li {
+    list-style: none;
+    
+    a {
+        text-decoration: none;
+    }
+}
+
+section {
+    ul {
+        @include display();
+
+        li {
+            max-width: 200px;
+        }
+
+        a {
+            color: black;
+        }
+    }
+}
